@@ -1,3 +1,3 @@
 # Boi Poka
 
-link:  tacit-distribution.surge.sh
+link: lewd-eggs.surge.sh
